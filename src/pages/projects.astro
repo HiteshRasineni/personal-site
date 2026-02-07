@@ -1,0 +1,17 @@
+---
+import Layout from "../components/Layout.astro";
+import { getRepos } from "../utils/github";
+
+const repos = await getRepos();
+---
+<Layout>
+  <h1>Projects</h1>
+
+  {repos.map(repo => (
+    <div style="margin-bottom:1.5rem;">
+      <h3>{repo.name}</h3>
+      <p>{repo.description}</p>
+      <a href={repo.html_url}>GitHub</a>
+    </div>
+  ))}
+</Layout>

@@ -1,0 +1,31 @@
+:root {
+    --bg: #fafafa;
+    --fg: #111;
+    --accent: #2563eb;
+    --maxw: 860px;
+  }
+  
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Inter, system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.7;
+  }
+  
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  
+  main {
+    max-width: var(--maxw);
+    margin: auto;
+    padding: 2rem 1.2rem;
+  }
+  
+  h1, h2, h3 {
+    line-height: 1.3;
+  }
+  
